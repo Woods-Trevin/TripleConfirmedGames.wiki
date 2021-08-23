@@ -34,22 +34,22 @@
 | ------------- |:-------------:| -----|
 | id      | integer | not null, primary key |
 |   name    |String|  not null |
-|  user_id |    Integer   |  not null, foreign key   |
+|  userId |    Integer   |  not null, foreign key   |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
-* `user_id` references `users` table
+* `userId` references `users` table
  
 ## `slapOns`
  
 | column name       | datatype           | details  |
 | ------------- |:-------------:| -----|
 | id      | integer | not null, primary key |
-| game_id |   Integer    |  foreign key   |
-| shelf_id |   Integer    |  not null, foreign key   |
+| gameId |   Integer    |  foreign key   |
+| shelfId |   Integer    |  not null, foreign key   |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
-* `game_id` references `games` table
-* `shelf_id` references `shelves` table
+* `gameId` references `games` table
+* `shelfId` references `shelves` table
  
 ## `gameCleanRatings`
  
@@ -57,12 +57,12 @@
 | ------------- |:-------------:| -----|
 | id      | integer | not null, primary key |
 |   rating    |   Integer    |  not null |
-| user_id |  Integer |  not null, foreign key   |
-| game_id |   Integer    |   not null, foreign key  |
+| userId |  Integer |  not null, foreign key   |
+| gameId |   Integer    |   not null, foreign key  |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
-* `user_id` references `users` table
-* `game_id` references `games` table
+* `userId` references `users` table
+* `gameId` references `games` table
  
 ## `reviewlikes`
  
@@ -70,12 +70,12 @@
 | ------------- |:-------------:| -----|
 | id      | integer | not null, primary key |
 |   like | boolean | not null  |
-| reviews_Id | Integer |  not null, foreign key   |
-| user_id | Integer |  not null, foreign key   |
+| reviewsId | Integer |  not null, foreign key   |
+| userId | Integer |  not null, foreign key   |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
-* `user_id` references `users` table
-* `reviews_Id` references `reviews` table
+* `userId` references `users` table
+* `reviewsId` references `reviews` table
  
 ## `reviews`
  
@@ -84,9 +84,9 @@
 | id      | integer | not null, primary key |
 | title      | varchar | not null |
 |  content  |    varchar  |  not null |
-| user_id |    Integer   |   not null, foreign key  |
-| game_id |    Integer   |   not null, foreign key  |
+| userId |    Integer   |   not null, foreign key  |
+| gameId |    Integer   |   not null, foreign key  |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
-* `user_id` references `users` table
-* `game_id` references `games` table
+* `userId` references `users` table
+* `gameId` references `games` table
