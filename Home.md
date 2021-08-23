@@ -1,4 +1,3 @@
-Welcome to the TripleConfirmedGames wiki!
 # Welcome to the TripleConfirmedGames wiki!
 This example will be based off of [GoodReads](https://www.goodreads.com/).
 
