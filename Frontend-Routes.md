@@ -50,6 +50,8 @@ A logged in user can view, add-to, edit, or delete to/from their personal Shelve
 * `GET /shelves`
  
 * `GET /shelves/:shelfId`
+
+* `POST /shelves`
  
 * `POST /shelves/:shelfId/edit`
  
